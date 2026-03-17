@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chiaki-ng Web Remote</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Chiaki-ng Web Remote</h1>
+      <p class="subtitle">Starte Remote Play im Browser-Tab</p>
+
+      <label for="bridgeUrl">Bridge HTTP URL</label>
+      <input id="bridgeUrl" type="url" value="http://127.0.0.1:9671" />
+
+      <div class="row">
+        <button id="saveConfig">Speichern</button>
+        <button id="openRemotePlay">Remote Play öffnen</button>
+      </div>
+
+      <p id="status" aria-live="polite">Bereit.</p>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
