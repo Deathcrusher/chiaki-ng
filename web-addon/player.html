@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chiaki-ng Web Remote Player</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="player-body">
+    <main class="player-layout">
+      <section class="player-pane">
+        <h1>Remote Play</h1>
+        <p id="playerStatus" aria-live="polite">Bereit.</p>
+        <img id="streamView" alt="Remote Play Stream" class="stream-view" />
+      </section>
+
+      <aside class="control-pane">
+        <label for="hostSelect">Host</label>
+        <select id="hostSelect"></select>
+
+        <label for="pinInput">PIN (8 Ziffern für Pairing)</label>
+        <input id="pinInput" type="text" maxlength="8" placeholder="12345678" />
+
+        <div class="row">
+          <button id="refreshHosts">Hosts laden</button>
+          <button id="pairHost" class="secondary">Pairen</button>
+        </div>
+
+        <div class="row">
+          <button id="startSession">Session starten</button>
+          <button id="stopSession" class="secondary">Session stoppen</button>
+        </div>
+
+        <p class="small">Keyboard: Pfeile, Enter, Shift, A/S für Test-Input.</p>
+      </aside>
+    </main>
+
+    <script type="module" src="player.js"></script>
+  </body>
+</html>
